@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "986746301524",
+    "project_id": "familytracker-ac313",
+    "storage_bucket": "familytracker-ac313.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:986746301524:android:4b1d93eddb99a1cba351c1",
+        "android_client_info": {
+          "package_name": "com.example.family_tracker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBsj7vBIZxldI1awP05SYYYNsyS8Y0jbBE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
